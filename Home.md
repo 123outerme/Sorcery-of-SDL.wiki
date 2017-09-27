@@ -1,1 +1,1 @@
-Welcome to the Sorcery-of-SDL wiki!
+Welcome to the Sorcery of Uvutu PC wiki! Here you will find many useful things such as controls, building the game from source, enemy stats, etc.
