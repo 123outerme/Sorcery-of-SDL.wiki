@@ -1,0 +1,4 @@
+# Controls
+Default controls are WASD, Space for Confirm, and Esc for Menu. You can modify your keymapping to whatever you want by starting Sorcery of Uvutu, going to Settings -> Configure Keys and selecting an action you want to modify, and binding a new key to that action by pressing it when prompted. You can't make two actions the same key; if you try, it'll ignore the request to change the second key you tried to make the same.
+
+If your keymapping file somehow got corrupted or you can't remember it anymore and want to reset it, open Sorcery of Uvutu and press Ctrl + R to reset your keymapping back to the default.
